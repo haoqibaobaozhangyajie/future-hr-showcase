@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Future HR OS Showcase</title>
+    <meta
+      name="description"
+      content="面向招聘 HR 的未来招聘展示页，用交互与动效展示人才发现、简历理解、AI 面试、薪资谈判与招聘中台的整合可能性。"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-noise" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#hero">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-copy">
+          <strong>Future HR OS</strong>
+          <small>Interactive recruiting showcase</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="主导航">
+        <a href="#ecosystem">原型矩阵</a>
+        <a href="#journey">候选人旅程</a>
+        <a href="#funnel">数字化漏斗</a>
+        <a href="#value">招聘视角价值</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">给招聘 HR 的未来场景展示页</p>
+          <h1>
+            <span class="title-line">未来招聘，</span>
+            <span class="title-line title-highlight">不是一个聊天框，</span>
+            <span class="title-line">而是一套会流动的</span>
+            <span class="title-line">数据、流程与判断系统。</span>
+          </h1>
+          <p class="lede">
+            我已经把人才地图、简历理解、AI 面试官、评估证据链、薪资谈判、招聘中台和情报联动做成了一组可组合原型。这个页面展示的不是空想，而是这些模块拼接之后，招聘现场会长什么样。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#journey">进入候选人旅程</a>
+            <a class="button button-secondary" href="#ecosystem">查看原型矩阵</a>
+          </div>
+          <div class="hero-note">
+            <span>演示说明</span>
+            <p>页面中的流程数字用于展示系统能力与招聘可能性，不代表对外业务承诺。</p>
+          </div>
+
+          <div class="hero-metrics">
+            <article class="metric-card">
+              <strong class="counter" data-target="7" data-suffix="+">0</strong>
+              <span>已成型招聘原型</span>
+            </article>
+            <article class="metric-card">
+              <strong class="counter" data-target="6">0</strong>
+              <span>核心招聘环节已覆盖</span>
+            </article>
+            <article class="metric-card">
+              <strong class="counter" data-target="24" data-suffix="h">0</strong>
+              <span>情报循环可扩展</span>
+            </article>
+            <article class="metric-card">
+              <strong class="counter" data-target="1">0</strong>
+              <span>统一叙事入口</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="招聘系统概念图">
+          <section class="command-panel glass-card">
+            <div class="command-header">
+              <span class="live-pill">
+                <span class="live-dot"></span>
+                Live showcase
+              </span>
+              <span class="time-pill" id="sceneTime">00:00 Asia/Shanghai</span>
+            </div>
+
+            <div class="orbit-board">
+              <div class="orbit-ring orbit-ring-one" aria-hidden="true"></div>
+              <div class="orbit-ring orbit-ring-two" aria-hidden="true"></div>
+              <div class="orbit-ring orbit-ring-three" aria-hidden="true"></div>
+              <div class="orbit-core">
+                <small>Recruiting AI OS</small>
+                <strong>从单点工具，走向协同系统</strong>
+              </div>
+              <article class="orbit-node orbit-node-a">
+                <span class="orbit-node-tag">01</span>
+                人才地图
+              </article>
+              <article class="orbit-node orbit-node-b">
+                <span class="orbit-node-tag">02</span>
+                简历理解
+              </article>
+              <article class="orbit-node orbit-node-c">
+                <span class="orbit-node-tag">03</span>
+                AI 面试
+              </article>
+              <article class="orbit-node orbit-node-d">
+                <span class="orbit-node-tag">04</span>
+                评估证据链
+              </article>
+              <article class="orbit-node orbit-node-e">
+                <span class="orbit-node-tag">05</span>
+                薪资策略
+              </article>
+              <article class="orbit-node orbit-node-f">
+                <span class="orbit-node-tag">06</span>
+                流程中台
+              </article>
+            </div>
+
+            <div class="signal-grid">
+              <article class="signal-card">
+                <p>人才发现</p>
+                <strong>87 profiles scanned</strong>
+                <div class="signal-bar"><span style="--signal-width: 87%"></span></div>
+              </article>
+              <article class="signal-card">
+                <p>面试风格</p>
+                <strong>3 interviewer modes</strong>
+                <div class="signal-bar"><span style="--signal-width: 76%"></span></div>
+              </article>
+              <article class="signal-card">
+                <p>谈薪引擎</p>
+                <strong>Nash strategy ready</strong>
+                <div class="signal-bar"><span style="--signal-width: 68%"></span></div>
+              </article>
+              <article class="signal-card">
+                <p>工作台</p>
+                <strong>Pipeline writeback planned</strong>
+                <div class="signal-bar"><span style="--signal-width: 54%"></span></div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="ticker">
+        <div class="ticker-track">
+          <span>Talent Mapper</span>
+          <span>Resume Parser</span>
+          <span>AI Interviewer</span>
+          <span>STAR Evidence</span>
+          <span>Negotiation Engine</span>
+          <span>Recruiting Workbench</span>
+          <span>HR Simulation</span>
+          <span>Daily Intelligence</span>
+          <span>Talent Mapper</span>
+          <span>Resume Parser</span>
+          <span>AI Interviewer</span>
+          <span>STAR Evidence</span>
+          <span>Negotiation Engine</span>
+          <span>Recruiting Workbench</span>
+          <span>HR Simulation</span>
+          <span>Daily Intelligence</span>
+        </div>
+      </section>
+
+      <section class="section" id="ecosystem">
+        <div class="section-heading">
+          <p class="section-tag">Prototype Constellation</p>
+          <h2>这不是一个孤立 demo，而是一组已经被拆出来的招聘能力模块。</h2>
+          <p>
+            每个模块都对应真实招聘动作。它们单独能跑，组合起来就是一个可以持续扩展的未来招聘操作台。
+          </p>
+        </div>
+
+        <div class="module-grid">
+          <article class="module-card">
+            <span class="module-index">01</span>
+            <h3>人才地图挖掘</h3>
+            <p class="module-source">`talent_mapper`</p>
+            <p>把公开信息、公司验证、候选人去重与排序变成一个智能雷达，而不是纯手工搜人。</p>
+            <div class="module-chips">
+              <span>画像抽取</span>
+              <span>公司验证</span>
+              <span>推荐排序</span>
+            </div>
+          </article>
+
+          <article class="module-card">
+            <span class="module-index">02</span>
+            <h3>简历理解引擎</h3>
+            <p class="module-source">`虚拟简历` + `简历筛选工作台`</p>
+            <p>支持 PDF / DOCX / TXT 解析，抽取教育、经历、技能，并把非结构化简历变成可比较的数据。</p>
+            <div class="module-chips">
+              <span>结构化解析</span>
+              <span>样本生成</span>
+              <span>批量处理</span>
+            </div>
+          </article>
+
+          <article class="module-card">
+            <span class="module-index">03</span>
+            <h3>AI 面试官</h3>
+            <p class="module-source">`ai面试官_minimax`</p>
+            <p>多风格、多角色、可语音互动的面试系统，让初筛不只是问答，而是有节奏的结构化追问。</p>
+            <div class="module-chips">
+              <span>语音输入输出</span>
+              <span>风格切换</span>
+              <span>实时对话</span>
+            </div>
+          </article>
+
+          <article class="module-card">
+            <span class="module-index">04</span>
+            <h3>评估与证据链</h3>
+            <p class="module-source">Interview analytics</p>
+            <p>STAR 行为面试分析、能力雷达图、逻辑一致性检测和报告生成，让“印象判断”变成可追溯结论。</p>
+            <div class="module-chips">
+              <span>STAR</span>
+              <span>雷达评分</span>
+              <span>证据回溯</span>
+            </div>
+          </article>
+
+          <article class="module-card">
+            <span class="module-index">05</span>
+            <h3>薪资博弈引擎</h3>
+            <p class="module-source">`AI_Negotiator`</p>
+            <p>把谈薪拆成策略识别、多轮状态机和纳什均衡，不再只靠经验硬聊。</p>
+            <div class="module-chips">
+              <span>策略识别</span>
+              <span>异常检测</span>
+              <span>议价可视化</span>
+            </div>
+          </article>
+
+          <article class="module-card">
+            <span class="module-index">06</span>
+            <h3>招聘 AI 工作台</h3>
+            <p class="module-source">`招聘AI工作台`</p>
+            <p>把职位、候选人、阶段流转、操作日志和下一步动作收拢到统一入口，形成 ATS 中台雏形。</p>
+            <div class="module-chips">
+              <span>候选人视图</span>
+              <span>阶段流转</span>
+              <span>操作日志</span>
+            </div>
+          </article>
+
+          <article class="module-card">
+            <span class="module-index">07</span>
+            <h3>工作流与情报联动</h3>
+            <p class="module-source">`hr_simulation` + `每日情报局`</p>
+            <p>把日报、晨会、市场情报与招聘流程连接起来，让招聘决策不只看候选人，也看外部环境。</p>
+            <div class="module-chips">
+              <span>日报自动化</span>
+              <span>流程模拟</span>
+              <span>市场情报</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="journey">
+        <div class="section-heading">
+          <p class="section-tag">Candidate Journey</p>
+          <h2>一个候选人从被发现到进入 Offer，数据与判断会如何流动？</h2>
+          <p>
+            下面这段自动播放的旅程，就是未来招聘最直观的样子。不是单次 AI 输出，而是每一步都有状态、证据和下一动作。
+          </p>
+        </div>
+
+        <div class="journey-layout">
+          <div class="journey-steps" id="journeySteps" aria-label="候选人阶段">
+            <button class="journey-step active" data-step="0">
+              <span>01</span>
+              人才发现
+            </button>
+            <button class="journey-step" data-step="1">
+              <span>02</span>
+              简历理解
+            </button>
+            <button class="journey-step" data-step="2">
+              <span>03</span>
+              AI 初面
+            </button>
+            <button class="journey-step" data-step="3">
+              <span>04</span>
+              谈薪策略
+            </button>
+            <button class="journey-step" data-step="4">
+              <span>05</span>
+              中台回写
+            </button>
+          </div>
+
+          <div class="journey-console glass-card" id="journeyConsole">
+            <div class="console-header">
+              <div>
+                <p class="console-tag">Candidate / Demo</p>
+                <h3 id="journeyCandidate">候选人 A-17</h3>
+              </div>
+              <div class="status-cluster">
+                <span class="status-pill">Live state</span>
+                <span class="status-pill status-pill-amber" id="journeyStage">人才发现</span>
+              </div>
+            </div>
+
+            <div class="console-grid">
+              <article class="console-card">
+                <p class="console-label">岗位与来源</p>
+                <strong id="journeyRole">高级算法招聘</strong>
+                <span id="journeySource">公开信息画像 + 公司验证</span>
+              </article>
+
+              <article class="console-card">
+                <p class="console-label">当前风险</p>
+                <strong id="journeyRisk">履历跨度待验证</strong>
+                <span>系统会在后续环节自动追问。</span>
+              </article>
+
+              <article class="console-card console-card-wide">
+                <p class="console-label">AI 当前动作</p>
+                <h4 id="journeyActionTitle">从公开信息中定位目标候选人</h4>
+                <p id="journeyActionCopy">
+                  基于目标 JD 对技能、公司、职级进行筛选，自动做初步匹配并验证任职公司真实性。
+                </p>
+              </article>
+
+              <article class="console-card">
+                <p class="console-label">本步输出</p>
+                <strong id="journeyOutput">候选人画像 + 初筛摘要</strong>
+                <span id="journeyNext">下一步：发起简历理解</span>
+              </article>
+
+              <article class="console-card">
+                <p class="console-label">系统判断</p>
+                <div class="score-stack">
+                  <div class="score-item">
+                    <span id="scoreLabelOne">岗位匹配</span>
+                    <strong id="scoreValueOne">82</strong>
+                    <div class="score-bar"><span id="scoreBarOne" style="width: 82%"></span></div>
+                  </div>
+                  <div class="score-item">
+                    <span id="scoreLabelTwo">信息可信度</span>
+                    <strong id="scoreValueTwo">76</strong>
+                    <div class="score-bar"><span id="scoreBarTwo" style="width: 76%"></span></div>
+                  </div>
+                  <div class="score-item">
+                    <span id="scoreLabelThree">自动化完成度</span>
+                    <strong id="scoreValueThree">64</strong>
+                    <div class="score-bar"><span id="scoreBarThree" style="width: 64%"></span></div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="rail-shell">
+              <div class="rail-line"></div>
+              <div class="rail-progress" id="journeyProgress"></div>
+              <div class="rail-token" id="journeyToken"></div>
+              <span class="rail-marker" style="left: 6%">发现</span>
+              <span class="rail-marker" style="left: 28%">解析</span>
+              <span class="rail-marker" style="left: 52%">面试</span>
+              <span class="rail-marker" style="left: 77%">谈薪</span>
+              <span class="rail-marker" style="left: 94%">中台</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="funnel">
+        <div class="section-heading">
+          <p class="section-tag">Flow With Numbers</p>
+          <h2>招聘的未来价值，不只是自动化，而是每一步都能量化、追踪、复盘。</h2>
+          <p>你可以调整候选人池规模与招聘场景，看看这套系统在不同任务下如何给出动态流程视图。</p>
+        </div>
+
+        <div class="funnel-shell glass-card">
+          <div class="funnel-controls">
+            <div class="control-copy">
+              <p class="console-label">演示候选人池规模</p>
+              <h3><span id="rangeValue">140</span> 位候选人进入流程</h3>
+              <p id="scenarioDescription">社招核心岗：更关注结构化筛选、AI 面试效率与后续转化质量。</p>
+            </div>
+
+            <input
+              class="range-input"
+              id="candidateRange"
+              type="range"
+              min="60"
+              max="300"
+              step="10"
+              value="140"
+              aria-label="调整候选人数量"
+            />
+
+            <div class="scenario-switcher" id="scenarioSwitcher" aria-label="切换招聘场景">
+              <button class="scenario-pill active" data-scenario="core">社招核心岗</button>
+              <button class="scenario-pill" data-scenario="campus">校招海选</button>
+              <button class="scenario-pill" data-scenario="executive">中高端猎头</button>
+            </div>
+          </div>
+
+          <div class="funnel-chart" id="funnelChart">
+            <article class="funnel-stage" data-stage="0">
+              <div class="stage-meta">
+                <span>人才进入</span>
+                <strong id="stageValue0">140</strong>
+              </div>
+              <div class="stage-bar"><span id="stageBar0"></span></div>
+            </article>
+
+            <article class="funnel-stage" data-stage="1">
+              <div class="stage-meta">
+                <span>结构化 shortlist</span>
+                <strong id="stageValue1">48</strong>
+              </div>
+              <div class="stage-bar"><span id="stageBar1"></span></div>
+            </article>
+
+            <article class="funnel-stage" data-stage="2">
+              <div class="stage-meta">
+                <span>AI 深入面试</span>
+                <strong id="stageValue2">20</strong>
+              </div>
+              <div class="stage-bar"><span id="stageBar2"></span></div>
+            </article>
+
+            <article class="funnel-stage" data-stage="3">
+              <div class="stage-meta">
+                <span>Offer 讨论</span>
+                <strong id="stageValue3">8</strong>
+              </div>
+              <div class="stage-bar"><span id="stageBar3"></span></div>
+            </article>
+
+            <article class="funnel-stage" data-stage="4">
+              <div class="stage-meta">
+                <span>入职推进</span>
+                <strong id="stageValue4">4</strong>
+              </div>
+              <div class="stage-bar"><span id="stageBar4"></span></div>
+            </article>
+          </div>
+
+          <div class="insight-grid">
+            <article class="insight-card">
+              <p>预计初筛耗时下降</p>
+              <strong id="insightSpeed">61%</strong>
+              <span>把重复筛选动作交给结构化流程与 AI 面试。</span>
+            </article>
+            <article class="insight-card">
+              <p>证据化评估覆盖率</p>
+              <strong id="insightCoverage">91%</strong>
+              <span>从“印象评价”变成有证据链的评分记录。</span>
+            </article>
+            <article class="insight-card">
+              <p>下一动作明确度</p>
+              <strong id="insightClarity">88%</strong>
+              <span>每一位候选人都有清晰的下一步建议与风险提示。</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section value-section" id="value">
+        <div class="section-heading">
+          <p class="section-tag">Why It Matters</p>
+          <h2>这个页面想让 HR 看到的，不是“我会用 AI”，而是“我已经在重构招聘工作本身”。</h2>
+        </div>
+
+        <div class="value-grid">
+          <article class="value-card">
+            <h3>理解招聘业务</h3>
+            <p>我不是只做一个机器人，而是把招聘拆成 sourcing、筛选、面试、评估、谈薪、流程回写这些业务环节逐个搭起来。</p>
+          </article>
+          <article class="value-card">
+            <h3>能做端到端原型</h3>
+            <p>从数据处理、语音交互、流程设计到可视化界面，我已经有多个小应用在支撑这套叙事，不是空白概念图。</p>
+          </article>
+          <article class="value-card">
+            <h3>有系统化产品思维</h3>
+            <p>真正有价值的不是单个功能，而是这些能力如何被串联成一个工作台，成为未来 HR 的操作系统。</p>
+          </article>
+        </div>
+
+        <div class="closing-banner glass-card">
+          <p>
+            如果继续往下打磨，这套原型可以进一步接 ATS、CRM、飞书、邮件与排期系统，逐步从“作品展示”走向真正可用的招聘 AI 平台。
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Built as an interactive recruiting narrative for portfolio and recruiter conversations.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
